@@ -23,7 +23,7 @@ const Footer = () => {
     <footer className="relative overflow-hidden border-t border-slate-200 bg-gradient-to-b from-white to-primary-50/30">
       {/* Decorative elements */}
       <div className="absolute -right-20 -top-20 h-60 w-60 rounded-full bg-primary-100/50 blur-3xl" />
-      <div className="absolute -left-20 bottom-0 h-40 w-40 rounded-full bg-accent-100/30 blur-2xl" />
+      <div className="absolute -left-20 bottom-0 h-40 w-40 rounded-full bg-primary-200/30 blur-2xl" />
       
       <div className="relative mx-auto max-w-7xl px-4 py-16">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
@@ -106,11 +106,12 @@ const Footer = () => {
             <h3 className="text-sm font-bold text-slate-900 uppercase tracking-wider mb-4">Quick Links</h3>
             <ul className="space-y-3 text-sm">
               {[
-                { path: '/about', label: 'About Us' },
-                { path: '/client-solutions', label: 'Client Solutions' },
+                { path: '/company', label: 'About Us' },
+                { path: '/company#solutions', label: 'Our Solutions' },
+                { path: '/company#careers', label: 'Join Our Team' },
                 { path: '/calculators', label: 'Calculators' },
                 { path: '/knowledge', label: 'Knowledge Hub' },
-                { path: '/contact', label: 'Contact' },
+                { path: '/company#contact', label: 'Contact' },
               ].map((link) => (
                 <li key={link.path}>
                   <Link 

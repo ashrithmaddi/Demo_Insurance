@@ -111,7 +111,7 @@ const Agent = () => {
         </div>
 
         <div className="relative overflow-hidden rounded-2xl bg-white p-6 shadow-xl shadow-slate-200/50 ring-1 ring-slate-100">
-          <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-primary-500 to-accent-500" />
+          <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-primary-500 to-primary-300" />
           
           {error && (
             <div className="mb-4 rounded-lg bg-red-50 p-3 text-sm text-red-700 ring-1 ring-red-100">{error}</div>

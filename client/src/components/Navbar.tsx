@@ -3,12 +3,10 @@ import { Link, NavLink, useLocation } from 'react-router-dom';
 
 const NAV_ITEMS = [
   { path: '/', label: 'Home' },
-  { path: '/about', label: 'About Us' },
-  { path: '/client-solutions', label: 'Client Solutions' },
+  { path: '/company', label: 'Company' },
   { path: '/calculators', label: 'Calculators' },
   { path: '/knowledge', label: 'Knowledge Hub' },
-  { path: '/business', label: 'Business' },
-  { path: '/contact', label: 'Contact' },
+  { path: '/dashboard', label: 'Dashboard' },
 ];
 
 const Navbar = () => {
@@ -35,7 +33,7 @@ const Navbar = () => {
       }`}
     >
       {/* Top accent bar */}
-      <div className="h-1 bg-gradient-to-r from-primary-500 via-accent-500 to-primary-600" />
+      <div className="h-1 bg-gradient-to-r from-primary-500 via-primary-400 to-primary-600" />
       
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3">
         <Link to="/" className="group flex items-center gap-3">
@@ -48,7 +46,7 @@ const Navbar = () => {
               </svg>
             </div>
             {/* Accent dot */}
-            <div className="absolute -right-1 -top-1 h-3 w-3 rounded-full bg-accent-500 ring-2 ring-white" />
+            <div className="absolute -right-1 -top-1 h-3 w-3 rounded-full bg-primary-300 ring-2 ring-white" />
           </div>
           <div className="flex flex-col">
             <span className="text-xl font-bold tracking-tight">
@@ -77,7 +75,7 @@ const Navbar = () => {
                 <>
                   {item.label}
                   {isActive && (
-                    <span className="absolute bottom-0 left-1/2 h-0.5 w-8 -translate-x-1/2 rounded-full bg-gradient-to-r from-primary-500 to-accent-500" />
+                    <span className="absolute bottom-0 left-1/2 h-0.5 w-8 -translate-x-1/2 rounded-full bg-gradient-to-r from-primary-500 to-primary-300" />
                   )}
                 </>
               )}
@@ -97,7 +95,7 @@ const Navbar = () => {
             to="/register"
             className="group relative overflow-hidden rounded-full bg-gradient-to-r from-primary-600 to-primary-500 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-primary-500/30 transition-all hover:shadow-xl hover:shadow-primary-500/40"
           >
-            <span className="absolute inset-0 bg-gradient-to-r from-accent-500 to-accent-400 opacity-0 transition-opacity group-hover:opacity-100" />
+            <span className="absolute inset-0 bg-gradient-to-r from-primary-400 to-primary-300 opacity-0 transition-opacity group-hover:opacity-100" />
             <span className="relative flex items-center gap-2">
               Register
               <svg className="h-4 w-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -142,7 +140,7 @@ const Navbar = () => {
                   [
                     'rounded-xl px-4 py-3 text-sm font-medium transition-all',
                     isActive || location.pathname === item.path
-                      ? 'bg-gradient-to-r from-primary-50 to-accent-50 text-primary-700 border-l-4 border-primary-500'
+                      ? 'bg-gradient-to-r from-primary-50 to-primary-100 text-primary-700 border-l-4 border-primary-500'
                       : 'text-slate-700 hover:bg-slate-50',
                   ].join(' ')
                 }

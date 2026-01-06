@@ -26,7 +26,7 @@ const Dashboard = () => {
       {/* Hero Header */}
       <section className="relative overflow-hidden bg-gradient-to-br from-primary-600 via-primary-500 to-primary-700 px-4 py-12">
         <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute -right-20 -top-20 h-60 w-60 rounded-full bg-accent-500/20 blur-3xl" />
+          <div className="absolute -right-20 -top-20 h-60 w-60 rounded-full bg-primary-400/20 blur-3xl" />
           <div className="absolute -bottom-10 -left-10 h-40 w-40 rounded-full bg-white/10 blur-2xl" />
         </div>
         <div className="relative mx-auto max-w-6xl">
@@ -80,30 +80,30 @@ const Dashboard = () => {
               </p>
             </div>
             <div className="relative overflow-hidden rounded-2xl bg-white p-6 shadow-xl shadow-slate-200/50 ring-1 ring-slate-100">
-              <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-accent-500 to-accent-600" />
+              <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-primary-400 to-primary-500" />
               <div className="flex items-center gap-3 mb-3">
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-accent-100">
-                  <svg className="h-5 w-5 text-accent-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-50">
+                  <svg className="h-5 w-5 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7" />
                   </svg>
                 </div>
                 <p className="text-sm font-medium text-slate-600">Returns</p>
               </div>
-              <p className="text-2xl font-bold text-accent-600">
+              <p className="text-2xl font-bold text-primary-600">
                 ₹{investmentSummary.returns.toLocaleString('en-IN')}
               </p>
             </div>
             <div className="relative overflow-hidden rounded-2xl bg-white p-6 shadow-xl shadow-slate-200/50 ring-1 ring-slate-100">
-              <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-secondary-500 to-secondary-600" />
+              <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-primary-400 to-primary-500" />
               <div className="flex items-center gap-3 mb-3">
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-secondary-100">
-                  <svg className="h-5 w-5 text-secondary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-100">
+                  <svg className="h-5 w-5 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
                   </svg>
                 </div>
                 <p className="text-sm font-medium text-slate-600">Return %</p>
               </div>
-              <p className="text-2xl font-bold text-secondary-600">
+              <p className="text-2xl font-bold text-primary-600">
                 {investmentSummary.returnPercentage}%
               </p>
             </div>
@@ -112,7 +112,7 @@ const Dashboard = () => {
           <div className="grid gap-6 md:grid-cols-2">
             {/* Upcoming Renewals */}
             <div className="relative overflow-hidden rounded-2xl bg-white p-6 shadow-xl shadow-slate-200/50 ring-1 ring-slate-100">
-              <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-primary-500 to-accent-500" />
+              <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-primary-500 to-primary-300" />
               <h2 className="text-xl font-bold text-slate-900 mb-4">Upcoming Renewals</h2>
               <div className="space-y-3">
                 {upcomingRenewals.map((renewal, index) => (
@@ -136,7 +136,7 @@ const Dashboard = () => {
 
             {/* Quick Links */}
             <div className="relative overflow-hidden rounded-2xl bg-white p-6 shadow-xl shadow-slate-200/50 ring-1 ring-slate-100">
-              <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-accent-500 to-primary-500" />
+              <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-primary-300 to-primary-500" />
               <h2 className="text-xl font-bold text-slate-900 mb-4">Quick Links</h2>
               <div className="grid grid-cols-2 gap-3">
                 {quickLinks.map((link, index) => (
@@ -155,7 +155,7 @@ const Dashboard = () => {
 
           {/* Recent Activity */}
           <div className="mt-6 relative overflow-hidden rounded-2xl bg-white p-6 shadow-xl shadow-slate-200/50 ring-1 ring-slate-100">
-            <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-primary-500 via-accent-500 to-secondary-500" />
+            <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-primary-500 via-primary-300 to-primary-700" />
             <h2 className="text-xl font-bold text-slate-900 mb-4">Recent Activity</h2>
             <div className="space-y-4">
               <div className="flex items-center justify-between border-b border-slate-100 pb-4">
@@ -174,8 +174,8 @@ const Dashboard = () => {
               </div>
               <div className="flex items-center justify-between border-b border-slate-100 pb-4">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-accent-100">
-                    <svg className="h-5 w-5 text-accent-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-50">
+                    <svg className="h-5 w-5 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
                   </div>
@@ -184,12 +184,12 @@ const Dashboard = () => {
                     <p className="text-sm text-slate-500">Health Insurance - Due in 15 days</p>
                   </div>
                 </div>
-                <span className="rounded-full bg-accent-100 px-3 py-1 text-xs font-semibold text-accent-700">Pending</span>
+                <span className="rounded-full bg-primary-50 px-3 py-1 text-xs font-semibold text-primary-700">Pending</span>
               </div>
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-secondary-100">
-                    <svg className="h-5 w-5 text-secondary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-100">
+                    <svg className="h-5 w-5 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                     </svg>
                   </div>
@@ -198,7 +198,7 @@ const Dashboard = () => {
                     <p className="text-sm text-slate-500">Last updated: 2 days ago</p>
                   </div>
                 </div>
-                <button className="text-sm font-semibold text-secondary-600 hover:text-secondary-700">View Report</button>
+                <button className="text-sm font-semibold text-primary-600 hover:text-primary-700">View Report</button>
               </div>
             </div>
           </div>

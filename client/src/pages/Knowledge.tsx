@@ -91,11 +91,11 @@ const getCategoryColor = (category: string) => {
     case 'Insurance':
       return 'bg-primary-100 text-primary-700';
     case 'Investments':
-      return 'bg-accent-100 text-accent-700';
+      return 'bg-primary-50 text-primary-700';
     case 'Planning':
-      return 'bg-secondary-100 text-secondary-700';
+      return 'bg-primary-100 text-primary-700';
     case 'Financial Literacy':
-      return 'bg-emerald-100 text-emerald-700';
+      return 'bg-primary-50 text-primary-700';
     default:
       return 'bg-slate-100 text-slate-700';
   }
@@ -114,7 +114,7 @@ const Knowledge = () => {
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-primary-600 via-primary-500 to-primary-700 px-4 py-16">
         <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute -right-20 -top-20 h-60 w-60 rounded-full bg-accent-500/20 blur-3xl" />
+          <div className="absolute -right-20 -top-20 h-60 w-60 rounded-full bg-primary-400/20 blur-3xl" />
           <div className="absolute -bottom-10 -left-10 h-40 w-40 rounded-full bg-white/10 blur-2xl" />
         </div>
         <div className="relative mx-auto max-w-4xl text-center">
@@ -155,7 +155,7 @@ const Knowledge = () => {
                 className="group relative overflow-hidden rounded-2xl bg-white p-6 shadow-xl shadow-slate-200/50 ring-1 ring-slate-100 transition-all hover:shadow-2xl hover:-translate-y-1"
                 style={{ animationDelay: `${index * 100}ms` }}
               >
-                <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-primary-500 to-accent-500" />
+                <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-primary-500 to-primary-300" />
                 <div className="flex items-start justify-between mb-4">
                   <span className={`inline-block rounded-full px-3 py-1 text-xs font-semibold ${getCategoryColor(article.category)}`}>
                     {article.category}
@@ -207,21 +207,21 @@ const Knowledge = () => {
       {/* Newsletter Section */}
       <section className="px-4">
         <div className="mx-auto max-w-6xl">
-          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-accent-500 via-accent-400 to-accent-600 px-8 py-12 text-center text-white shadow-2xl shadow-accent-900/20">
+          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary-500 via-primary-400 to-primary-600 px-8 py-12 text-center text-white shadow-2xl shadow-primary-900/20">
             <div className="absolute inset-0 overflow-hidden">
               <div className="absolute -right-20 -top-20 h-60 w-60 rounded-full bg-white/10 blur-3xl" />
               <div className="absolute -bottom-10 -left-10 h-40 w-40 rounded-full bg-primary-500/20 blur-2xl" />
             </div>
             <div className="relative">
               <h2 className="text-2xl font-bold sm:text-3xl">Stay Updated</h2>
-              <p className="mt-2 text-accent-100">Subscribe to our newsletter for the latest financial insights and tips.</p>
+              <p className="mt-2 text-primary-100">Subscribe to our newsletter for the latest financial insights and tips.</p>
               <div className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto">
                 <input
                   type="email"
                   placeholder="Enter your email"
                   className="w-full sm:flex-1 rounded-full border-2 border-white/30 bg-white/10 px-6 py-3 text-sm text-white placeholder-white/70 backdrop-blur-sm focus:border-white focus:outline-none"
                 />
-                <button className="w-full sm:w-auto rounded-full bg-white px-8 py-3 text-sm font-bold text-accent-700 shadow-lg transition-all hover:shadow-xl hover:scale-105">
+                <button className="w-full sm:w-auto rounded-full bg-white px-8 py-3 text-sm font-bold text-primary-700 shadow-lg transition-all hover:shadow-xl hover:scale-105">
                   Subscribe
                 </button>
               </div>

@@ -150,9 +150,9 @@ const RetirementCalculator = () => {
 
   return (
     <div className="group relative overflow-hidden rounded-2xl bg-white p-6 shadow-lg shadow-slate-200/50 ring-1 ring-slate-100 transition-all hover:shadow-xl">
-      <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-accent-500 to-accent-600" />
+      <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-primary-400 to-primary-500" />
       <div className="flex items-center gap-3 mb-4">
-        <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-accent-500 to-accent-600 text-white shadow-lg shadow-accent-500/30">
+        <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-primary-400 to-primary-500 text-white shadow-lg shadow-primary-400/30">
           <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
           </svg>
@@ -170,7 +170,7 @@ const RetirementCalculator = () => {
               type="number"
               value={currentAge}
               onChange={(e) => setCurrentAge(e.target.value)}
-              className="mt-1.5 w-full rounded-xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm transition-all focus:border-accent-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-accent-100"
+              className="mt-1.5 w-full rounded-xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm transition-all focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-primary-100"
               required
               min="18"
               max="70"
@@ -183,7 +183,7 @@ const RetirementCalculator = () => {
               type="number"
               value={retirementAge}
               onChange={(e) => setRetirementAge(e.target.value)}
-              className="mt-1.5 w-full rounded-xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm transition-all focus:border-accent-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-accent-100"
+              className="mt-1.5 w-full rounded-xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm transition-all focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-primary-100"
               required
               min="50"
               max="80"
@@ -197,7 +197,7 @@ const RetirementCalculator = () => {
             type="number"
             value={currentSavings}
             onChange={(e) => setCurrentSavings(e.target.value)}
-            className="mt-1.5 w-full rounded-xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm transition-all focus:border-accent-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-accent-100"
+              className="mt-1.5 w-full rounded-xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm transition-all focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-primary-100"
             required
             min="0"
             placeholder="500000"
@@ -209,7 +209,7 @@ const RetirementCalculator = () => {
             type="number"
             value={monthlyContribution}
             onChange={(e) => setMonthlyContribution(e.target.value)}
-            className="mt-1.5 w-full rounded-xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm transition-all focus:border-accent-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-accent-100"
+              className="mt-1.5 w-full rounded-xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm transition-all focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-primary-100"
             required
             min="0"
             placeholder="15000"
@@ -221,7 +221,7 @@ const RetirementCalculator = () => {
             type="number"
             value={expectedReturn}
             onChange={(e) => setExpectedReturn(e.target.value)}
-            className="mt-1.5 w-full rounded-xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm transition-all focus:border-accent-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-accent-100"
+            className="mt-1.5 w-full rounded-xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm transition-all focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-primary-100"
             required
             min="0"
             max="15"
@@ -231,16 +231,16 @@ const RetirementCalculator = () => {
         </div>
         <button
           type="submit"
-          className="w-full rounded-xl bg-gradient-to-r from-accent-600 to-accent-500 px-4 py-3 text-sm font-bold text-white shadow-lg shadow-accent-500/30 transition-all hover:shadow-xl hover:shadow-accent-500/40"
+          className="w-full rounded-xl bg-gradient-to-r from-primary-600 to-primary-400 px-4 py-3 text-sm font-bold text-white shadow-lg shadow-primary-500/30 transition-all hover:shadow-xl hover:shadow-primary-500/40"
         >
           Calculate
         </button>
       </form>
       {result && (
-        <div className="mt-6 rounded-xl bg-gradient-to-br from-accent-50 to-accent-100/50 p-4 ring-1 ring-accent-200">
-          <p className="text-sm font-semibold text-accent-700">{result.title}</p>
-          <p className="mt-1 text-3xl font-bold text-accent-600">{result.value}</p>
-          <p className="mt-2 text-xs text-accent-600/80">{result.description}</p>
+        <div className="mt-6 rounded-xl bg-gradient-to-br from-primary-50 to-primary-100/40 p-4 ring-1 ring-primary-200">
+          <p className="text-sm font-semibold text-primary-700">{result.title}</p>
+          <p className="mt-1 text-3xl font-bold text-primary-600">{result.value}</p>
+          <p className="mt-2 text-xs text-primary-600/80">{result.description}</p>
         </div>
       )}
     </div>
@@ -283,9 +283,9 @@ const ChildFutureCalculator = () => {
 
   return (
     <div className="group relative overflow-hidden rounded-2xl bg-white p-6 shadow-lg shadow-slate-200/50 ring-1 ring-slate-100 transition-all hover:shadow-xl">
-      <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-primary-400 to-accent-500" />
+      <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-primary-400 to-primary-500" />
       <div className="flex items-center gap-3 mb-4">
-        <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-primary-500 to-accent-500 text-white shadow-lg shadow-primary-500/30">
+        <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-primary-500 to-primary-300 text-white shadow-lg shadow-primary-500/30">
           <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
           </svg>
@@ -352,15 +352,15 @@ const ChildFutureCalculator = () => {
         </div>
         <button
           type="submit"
-          className="w-full rounded-xl bg-gradient-to-r from-primary-500 to-accent-500 px-4 py-3 text-sm font-bold text-white shadow-lg shadow-primary-500/30 transition-all hover:shadow-xl"
+          className="w-full rounded-xl bg-gradient-to-r from-primary-600 to-primary-400 px-4 py-3 text-sm font-bold text-white shadow-lg shadow-primary-500/30 transition-all hover:shadow-xl"
         >
           Calculate
         </button>
       </form>
       {result && (
-        <div className="mt-6 rounded-xl bg-gradient-to-br from-primary-50 via-white to-accent-50 p-4 ring-1 ring-primary-200">
+        <div className="mt-6 rounded-xl bg-gradient-to-br from-primary-50 via-white to-primary-50 p-4 ring-1 ring-primary-200">
           <p className="text-sm font-semibold text-primary-700">{result.title}</p>
-          <p className="mt-1 text-3xl font-bold bg-gradient-to-r from-primary-600 to-accent-600 bg-clip-text text-transparent">{result.value}</p>
+          <p className="mt-1 text-3xl font-bold bg-gradient-to-r from-primary-600 to-primary-400 bg-clip-text text-transparent">{result.value}</p>
           <p className="mt-2 text-xs text-slate-600">{result.description}</p>
         </div>
       )}
@@ -374,7 +374,7 @@ const Calculators = () => {
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-primary-600 via-primary-500 to-primary-700 px-4 py-16">
         <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute -right-20 -top-20 h-60 w-60 rounded-full bg-accent-500/20 blur-3xl" />
+          <div className="absolute -right-20 -top-20 h-60 w-60 rounded-full bg-primary-400/20 blur-3xl" />
           <div className="absolute -bottom-10 -left-10 h-40 w-40 rounded-full bg-white/10 blur-2xl" />
         </div>
         <div className="relative mx-auto max-w-4xl text-center">
@@ -401,7 +401,7 @@ const Calculators = () => {
       {/* Tips Section */}
       <section className="px-4">
         <div className="mx-auto max-w-6xl">
-          <div className="rounded-2xl bg-gradient-to-br from-primary-50 via-white to-accent-50 p-8 ring-1 ring-primary-100">
+          <div className="rounded-2xl bg-gradient-to-br from-primary-50 via-white to-primary-50 p-8 ring-1 ring-primary-100">
             <h2 className="text-2xl font-bold text-slate-900 mb-6">Investment Tips</h2>
             <div className="grid gap-4 md:grid-cols-3">
               {[

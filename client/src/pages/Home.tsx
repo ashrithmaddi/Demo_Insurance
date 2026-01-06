@@ -85,81 +85,81 @@ const Home = () => {
           </div>
           
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            <div className="group relative overflow-hidden rounded-2xl bg-white p-6 shadow-lg shadow-slate-200/50 ring-1 ring-slate-100 transition-all hover:shadow-xl hover:shadow-primary-100/50 hover:-translate-y-1">
-              <div className="absolute top-0 right-0 h-32 w-32 bg-gradient-to-bl from-primary-50 to-transparent rounded-bl-full opacity-50" />
+            <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-primary-50 to-white p-6 shadow-lg shadow-primary-100/30 ring-1 ring-primary-100 transition-all hover:shadow-xl hover:shadow-primary-200/50 hover:-translate-y-1">
+              <div className="absolute top-0 right-0 h-32 w-32 bg-gradient-to-bl from-primary-100 to-transparent rounded-bl-full opacity-70" />
               <div className="relative">
                 <div className="mb-4 inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-primary-500 to-primary-600 text-white shadow-lg shadow-primary-500/30">
                   <svg className="h-7 w-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                   </svg>
                 </div>
-                <h3 className="text-xl font-bold text-slate-900">Financial Security First</h3>
+                <h3 className="text-xl font-bold text-primary-800">Financial Security First</h3>
                 <p className="mt-3 text-sm text-slate-600 leading-relaxed">
                   Take proactive steps today to secure your financial future. Avoid the pitfalls of delayed planning and build a solid foundation.
                 </p>
               </div>
             </div>
 
-            <div className="group relative overflow-hidden rounded-2xl bg-white p-6 shadow-lg shadow-slate-200/50 ring-1 ring-slate-100 transition-all hover:shadow-xl hover:shadow-primary-100/50 hover:-translate-y-1">
-              <div className="absolute top-0 right-0 h-32 w-32 bg-gradient-to-bl from-accent-50 to-transparent rounded-bl-full opacity-50" />
+            <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-primary-50 to-white p-6 shadow-lg shadow-primary-100/30 ring-1 ring-primary-100 transition-all hover:shadow-xl hover:shadow-primary-200/50 hover:-translate-y-1">
+              <div className="absolute top-0 right-0 h-32 w-32 bg-gradient-to-bl from-primary-100 to-transparent rounded-bl-full opacity-70" />
               <div className="relative">
-                <div className="mb-4 inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-accent-500 to-accent-600 text-white shadow-lg shadow-accent-500/30">
+                <div className="mb-4 inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-primary-500 to-primary-600 text-white shadow-lg shadow-primary-500/30">
                   <svg className="h-7 w-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
                   </svg>
                 </div>
-                <h3 className="text-xl font-bold text-slate-900">Protect Your Family</h3>
+                <h3 className="text-xl font-bold text-primary-800">Protect Your Family</h3>
                 <p className="mt-3 text-sm text-slate-600 leading-relaxed">
                   Ensure your loved ones are financially protected with comprehensive life and health insurance coverage tailored to your needs.
                 </p>
               </div>
             </div>
 
-            <div className="group relative overflow-hidden rounded-2xl bg-white p-6 shadow-lg shadow-slate-200/50 ring-1 ring-slate-100 transition-all hover:shadow-xl hover:shadow-primary-100/50 hover:-translate-y-1">
-              <div className="absolute top-0 right-0 h-32 w-32 bg-gradient-to-bl from-primary-50 to-transparent rounded-bl-full opacity-50" />
+            <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-primary-50 to-white p-6 shadow-lg shadow-primary-100/30 ring-1 ring-primary-100 transition-all hover:shadow-xl hover:shadow-primary-200/50 hover:-translate-y-1">
+              <div className="absolute top-0 right-0 h-32 w-32 bg-gradient-to-bl from-primary-100 to-transparent rounded-bl-full opacity-70" />
               <div className="relative">
-                <div className="mb-4 inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-primary-600 to-primary-700 text-white shadow-lg shadow-primary-500/30">
+                <div className="mb-4 inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-primary-500 to-primary-600 text-white shadow-lg shadow-primary-500/30">
                   <svg className="h-7 w-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
                   </svg>
                 </div>
-                <h3 className="text-xl font-bold text-slate-900">Maintain Your Lifestyle</h3>
+                <h3 className="text-xl font-bold text-primary-800">Maintain Your Lifestyle</h3>
                 <p className="mt-3 text-sm text-slate-600 leading-relaxed">
                   Maintain and enhance your lifestyle through strategic wealth management, investments, and retirement planning.
                 </p>
               </div>
             </div>
 
-            <div className="group relative overflow-hidden rounded-2xl bg-white p-6 shadow-lg shadow-slate-200/50 ring-1 ring-slate-100 transition-all hover:shadow-xl hover:shadow-primary-100/50 hover:-translate-y-1">
-              <div className="absolute top-0 right-0 h-32 w-32 bg-gradient-to-bl from-primary-50 to-transparent rounded-bl-full opacity-50" />
+            <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-primary-50 to-white p-6 shadow-lg shadow-primary-100/30 ring-1 ring-primary-100 transition-all hover:shadow-xl hover:shadow-primary-200/50 hover:-translate-y-1">
+              <div className="absolute top-0 right-0 h-32 w-32 bg-gradient-to-bl from-primary-100 to-transparent rounded-bl-full opacity-70" />
               <div className="relative">
                 <div className="mb-4 inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-primary-500 to-primary-600 text-white shadow-lg shadow-primary-500/30">
                   <svg className="h-7 w-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
                 </div>
-                <h3 className="text-xl font-bold text-slate-900">Build a Life Legacy</h3>
+                <h3 className="text-xl font-bold text-primary-800">Build a Life Legacy</h3>
                 <p className="mt-3 text-sm text-slate-600 leading-relaxed">
                   Create a lasting financial legacy for future generations through estate planning, wealth transfer, and strategic investments.
                 </p>
               </div>
             </div>
 
-            <div className="group relative overflow-hidden rounded-2xl bg-white p-6 shadow-lg shadow-slate-200/50 ring-1 ring-slate-100 transition-all hover:shadow-xl hover:shadow-accent-100/50 hover:-translate-y-1 md:col-span-2 lg:col-span-1">
-              <div className="absolute top-0 right-0 h-32 w-32 bg-gradient-to-bl from-accent-50 to-transparent rounded-bl-full opacity-50" />
+            <div className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-primary-50 to-white p-6 shadow-lg shadow-primary-100/30 ring-1 ring-primary-100 transition-all hover:shadow-xl hover:shadow-primary-200/50 hover:-translate-y-1 md:col-span-2 lg:col-span-1">
+              <div className="absolute top-0 right-0 h-32 w-32 bg-gradient-to-bl from-primary-100 to-transparent rounded-bl-full opacity-70" />
               <div className="relative">
-                <div className="mb-4 inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-accent-500 to-accent-600 text-white shadow-lg shadow-accent-500/30">
+                <div className="mb-4 inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-primary-500 to-primary-600 text-white shadow-lg shadow-primary-500/30">
                   <svg className="h-7 w-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
                 </div>
-                <h3 className="text-xl font-bold text-slate-900">Navigate Life's Uncertainties</h3>
+                <h3 className="text-xl font-bold text-primary-800">Navigate Life's Uncertainties</h3>
                 <p className="mt-3 text-sm text-slate-600 leading-relaxed mb-4">
                   Partner with trusted insurance providers to navigate life's uncertainties with confidence.
                 </p>
                 <div className="flex flex-wrap gap-2 mt-4">
-                  <span className="inline-flex items-center rounded-lg bg-primary-50 px-3 py-1.5 text-xs font-bold text-primary-700 ring-1 ring-primary-100">LIC</span>
-                  <span className="inline-flex items-center rounded-lg bg-accent-50 px-3 py-1.5 text-xs font-bold text-accent-700 ring-1 ring-accent-100">Star Health</span>
+                  <span className="inline-flex items-center rounded-lg bg-primary-100 px-3 py-1.5 text-xs font-bold text-primary-800 ring-1 ring-primary-200">LIC</span>
+                  <span className="inline-flex items-center rounded-lg bg-primary-50 px-3 py-1.5 text-xs font-bold text-primary-700 ring-1 ring-primary-200">Star Health</span>
                   <span className="inline-flex items-center rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-bold text-slate-700 ring-1 ring-slate-200">OIC</span>
                 </div>
               </div>
@@ -174,7 +174,7 @@ const Home = () => {
           <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary-600 via-primary-500 to-primary-700 px-8 py-16 text-center text-white shadow-2xl shadow-primary-900/20">
             {/* Decorative elements */}
             <div className="absolute inset-0 overflow-hidden">
-              <div className="absolute -right-20 -top-20 h-60 w-60 rounded-full bg-accent-500/20 blur-3xl" />
+              <div className="absolute -right-20 -top-20 h-60 w-60 rounded-full bg-primary-400/20 blur-3xl" />
               <div className="absolute -bottom-10 -left-10 h-40 w-40 rounded-full bg-white/10 blur-2xl" />
             </div>
             
@@ -188,10 +188,10 @@ const Home = () => {
               </p>
               <div className="mt-8 flex flex-wrap justify-center gap-4">
                 <Link
-                  to="/contact"
+                  to="/company#contact"
                   className="group relative overflow-hidden rounded-full bg-white px-8 py-4 text-sm font-bold text-primary-700 shadow-xl transition-all hover:shadow-2xl hover:scale-105"
                 >
-                  <span className="absolute inset-0 bg-gradient-to-r from-accent-100 to-accent-50 opacity-0 transition-opacity group-hover:opacity-100" />
+                  <span className="absolute inset-0 bg-gradient-to-r from-primary-100 to-primary-50 opacity-0 transition-opacity group-hover:opacity-100" />
                   <span className="relative flex items-center gap-2">
                     Connect with an Agent
                     <svg className="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -215,7 +215,7 @@ const Home = () => {
       <section className="px-4">
         <div className="mx-auto max-w-6xl space-y-10">
           <div className="text-center">
-            <span className="inline-block rounded-full bg-accent-100 px-4 py-1.5 text-sm font-semibold text-accent-700 mb-4">
+            <span className="inline-block rounded-full bg-primary-100 px-4 py-1.5 text-sm font-semibold text-primary-700 mb-4">
               Our Services
             </span>
             <h2 className="text-3xl font-bold text-slate-900 sm:text-4xl">Advisory Excellence for Every Life Stage</h2>
@@ -226,13 +226,13 @@ const Home = () => {
           </div>
           <div className="grid gap-6 md:grid-cols-3">
             {coreServices.map((service) => (
-              <div key={service.title} className="group relative overflow-hidden rounded-2xl bg-white p-8 shadow-lg shadow-slate-200/50 ring-1 ring-slate-100 transition-all hover:shadow-xl hover:-translate-y-1">
+              <div key={service.title} className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-primary-50 to-white p-8 shadow-lg shadow-primary-100/30 ring-1 ring-primary-100 transition-all hover:shadow-xl hover:-translate-y-1">
                 <div className="absolute -right-6 -top-6 h-24 w-24 rounded-full bg-gradient-to-br from-primary-100 to-primary-50 transition-transform group-hover:scale-150" />
                 <div className="relative">
-                  <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-primary-100 text-primary-600 transition-colors group-hover:bg-primary-600 group-hover:text-white">
+                  <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-primary-500 text-white transition-colors group-hover:bg-primary-600">
                     {service.icon}
                   </div>
-                  <h3 className="text-xl font-bold text-primary-700">{service.title}</h3>
+                  <h3 className="text-xl font-bold text-primary-800">{service.title}</h3>
                   <p className="mt-3 text-sm text-slate-600 leading-relaxed">{service.description}</p>
                 </div>
               </div>
@@ -243,8 +243,8 @@ const Home = () => {
 
       {/* Dashboards Section */}
       <section className="relative py-16 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-primary-50/50 via-white to-accent-50/30" />
-        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxwYXRoIGQ9Ik0wIDBoNjB2NjBIMHoiLz48cGF0aCBkPSJNMzAgMzBtLTEgMGExIDEgMCAxIDAgMiAwIDEgMSAwIDEgMCAtMiAwIiBmaWxsPSJyZ2JhKDIyLCAxNjMsIDc0LCAwLjEpIi8+PC9nPjwvc3ZnPg==')] opacity-60" />
+        <div className="absolute inset-0 bg-gradient-to-br from-primary-50/50 via-white to-primary-100/30" />
+        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxwYXRoIGQ9Ik0wIDBoNjB2NjBIMHoiLz48cGF0aCBkPSJNMzAgMzBtLTEgMGExIDEgMCAxIDAgMiAwIDEgMSAwIDEgMCAtMiAwIiBmaWxsPSJyZ2JhKDI0OSwgMTE1LCAyMiwgMC4xKSIvPjwvZz48L3N2Zz4=')] opacity-60" />
         
         <div className="relative mx-auto max-w-6xl space-y-10 px-4">
           <div className="md:flex md:items-end md:justify-between">
@@ -264,20 +264,20 @@ const Home = () => {
                 key={dashboard.name} 
                 className={`group relative overflow-hidden rounded-2xl p-6 shadow-lg transition-all hover:shadow-xl hover:-translate-y-1 ${
                   index === 0 ? 'bg-gradient-to-br from-primary-500 to-primary-600 text-white' :
-                  index === 1 ? 'bg-gradient-to-br from-accent-500 to-accent-600 text-white' :
-                  'bg-white ring-1 ring-slate-100'
+                  index === 1 ? 'bg-gradient-to-br from-primary-400 to-primary-500 text-white' :
+                  'bg-gradient-to-br from-primary-50 to-white ring-1 ring-primary-100'
                 }`}
               >
                 <div className={`absolute -right-8 -top-8 h-32 w-32 rounded-full ${
-                  index < 2 ? 'bg-white/10' : 'bg-primary-50'
+                  index < 2 ? 'bg-white/10' : 'bg-primary-100'
                 } transition-transform group-hover:scale-150`} />
                 <div className="relative">
                   <div className={`mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl ${
-                    index < 2 ? 'bg-white/20' : 'bg-primary-100 text-primary-600'
+                    index < 2 ? 'bg-white/20' : 'bg-primary-500 text-white'
                   }`}>
                     {dashboard.icon}
                   </div>
-                  <h3 className={`text-lg font-bold ${index < 2 ? 'text-white' : 'text-primary-700'}`}>{dashboard.name}</h3>
+                  <h3 className={`text-lg font-bold ${index < 2 ? 'text-white' : 'text-primary-800'}`}>{dashboard.name}</h3>
                   <ul className="mt-4 space-y-2">
                     {dashboard.items.map((item) => (
                       <li key={item} className="flex items-center gap-3 text-sm">
@@ -302,9 +302,9 @@ const Home = () => {
       {/* Future Vision Section */}
       <section className="px-4">
         <div className="mx-auto max-w-6xl">
-          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary-50 via-white to-accent-50 p-8 md:p-12 ring-1 ring-primary-100">
+          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary-50 via-white to-primary-100/50 p-8 md:p-12 ring-1 ring-primary-100">
             <div className="absolute -right-20 top-0 h-60 w-60 rounded-full bg-primary-100/50 blur-3xl" />
-            <div className="absolute -left-20 bottom-0 h-40 w-40 rounded-full bg-accent-100/50 blur-2xl" />
+            <div className="absolute -left-20 bottom-0 h-40 w-40 rounded-full bg-primary-200/50 blur-2xl" />
             
             <div className="relative grid gap-10 md:grid-cols-2 md:items-center">
               <div className="space-y-6">
@@ -329,9 +329,9 @@ const Home = () => {
                   ))}
                 </ul>
               </div>
-              <div className="rounded-2xl bg-white p-6 shadow-xl ring-1 ring-slate-100">
+              <div className="rounded-2xl bg-white p-6 shadow-xl ring-1 ring-primary-100">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-accent-100 text-accent-600">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-100 text-primary-600">
                     <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
                     </svg>
@@ -339,12 +339,12 @@ const Home = () => {
                   <h3 className="text-xl font-bold text-slate-900">What's Coming Next?</h3>
                 </div>
                 <div className="space-y-4">
-                  <div className="rounded-xl bg-slate-50 p-4">
+                  <div className="rounded-xl bg-primary-50 p-4 ring-1 ring-primary-100">
                     <p className="text-sm font-semibold text-primary-700">Phase 2</p>
                     <p className="text-sm text-slate-600 mt-1">Live data integrations, advanced analytics dashboards, and multi-language support.</p>
                   </div>
-                  <div className="rounded-xl bg-slate-50 p-4">
-                    <p className="text-sm font-semibold text-accent-700">Phase 3</p>
+                  <div className="rounded-xl bg-primary-50 p-4 ring-1 ring-primary-100">
+                    <p className="text-sm font-semibold text-primary-700">Phase 3</p>
                     <p className="text-sm text-slate-600 mt-1">Automated compliance, investment marketplaces, and client mobile apps.</p>
                   </div>
                 </div>

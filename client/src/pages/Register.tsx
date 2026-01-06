@@ -48,11 +48,11 @@ const Register = () => {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary-50 via-white to-accent-50/30 px-4 py-12">
+    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary-50 via-white to-primary-50/30 px-4 py-12">
       {/* Decorative elements */}
       <div className="fixed inset-0 overflow-hidden pointer-events-none">
         <div className="absolute -right-40 -top-40 h-80 w-80 rounded-full bg-primary-100/50 blur-3xl" />
-        <div className="absolute -left-40 -bottom-40 h-80 w-80 rounded-full bg-accent-100/50 blur-3xl" />
+        <div className="absolute -left-40 -bottom-40 h-80 w-80 rounded-full bg-primary-200/40 blur-3xl" />
       </div>
 
       <div className="relative w-full max-w-2xl">
@@ -76,7 +76,7 @@ const Register = () => {
 
         <div className="relative overflow-hidden rounded-3xl bg-white p-8 shadow-2xl shadow-slate-200/50 ring-1 ring-slate-100">
           {/* Top accent */}
-          <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-primary-500 via-accent-500 to-primary-600" />
+          <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-primary-500 via-primary-300 to-primary-600" />
           
           <div className="space-y-2 text-center mb-8">
             <span className="inline-block rounded-full bg-primary-100 px-4 py-1.5 text-xs font-semibold text-primary-700">
@@ -197,7 +197,7 @@ const Register = () => {
               type="submit"
               className="group sm:col-span-2 relative overflow-hidden rounded-xl bg-gradient-to-r from-primary-600 to-primary-500 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-primary-500/30 transition-all hover:shadow-xl hover:shadow-primary-500/40"
             >
-              <span className="absolute inset-0 bg-gradient-to-r from-accent-500 to-accent-400 opacity-0 transition-opacity group-hover:opacity-100" />
+              <span className="absolute inset-0 bg-gradient-to-r from-primary-400 to-primary-300 opacity-0 transition-opacity group-hover:opacity-100" />
               <span className="relative flex items-center justify-center gap-2">
                 Create Account
                 <svg className="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
